@@ -15,5 +15,11 @@
 ## Mapas de historias de usuario
 ![No sé](https://user-images.githubusercontent.com/108761435/200939888-d0d7370a-f458-44b2-9b21-22551f0024a2.PNG)
 ***
+## Flujo de tareas por funcionalidad.
+![Flujo de tareas por funcionalidades](https://user-images.githubusercontent.com/108761435/200942834-bd331ebc-9f4c-477e-813e-8febfbdd5533.PNG)
+***
+## Cuadro de objetos aplicando metodología OOUX
+
+
 
 
