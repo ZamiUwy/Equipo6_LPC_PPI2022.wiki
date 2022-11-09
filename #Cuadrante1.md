@@ -6,10 +6,36 @@
 
 ***
 ## Declaración de la situación
- Nuestra página es una inmobiliaria, pero el factor diferenciador es que nosotros somos un conector entre la persona que arrienda y la persona que busca un lugar para arrendar, todo esto siendo virtuales en su totalidad. Buscamos solucionar las problemáticas que se presentan a la hora de buscar una vivienda nueva, todo el papeleo que esta conlleva y todo otro tipo de problemas, como el tiempo invertido en buscar lugar, decidir entre las opciones, todo el tramite que esto genera, así como ese existen muchos más.
+ Existen muchos tipos de inmobiliarias, la mayoría siguen la misma estructura y por lo tanto todas cometen los mismos errores. 
+Muchas de ellas no se responsabilizan por los daños en la vivienda, a la hora de contratar a una inmobiliaria no terminan cumpliendo los acuerdos establecidos en un contrato, esto dejando en una mala posición al dueño que termina pagando por gastos externos. 
 
-La página consiste en que los arrendadores publiquen sus viviendas, con los datos, requisitos y reglas. Todo esto para saber más al respecto de la casa. Con eso nosotros nos encargamos de crear el perfil adecuado de la vivienda, publicarla en nuestra plataforma y encontrarle un inquilino a esa vivienda, mediante recomendaciones por características, la zona en que se encuentra, o que el propio cliente la busque en específico.
+También se presentan otros problemas por parte de los clientes, la mayoría de las inmobiliarias exigen muchos papeles a la hora de realizar los trámites y la atención al cliente es negligente. 
+Las inmobiliarias también tienen una mala organización a la hora de presentar las viviendas. Todo lo antes dicho ha influenciado a que muchos dueños de viviendas decidan no contratar estos servicios, y los clientes se sientan inseguros a la hora de elegir una inmobiliaria en la cual poder confiar su bienestar.
 
-También nuestros usuarios que quieran buscar su lugar de preferencia lo harán,  con unos simples datos, como algunas características que busca, o puede ser la zona también en la que desea vivir incluso se podría con la opción de recomendado de nuestra página, además ofrece a los usuarios un sistema de búsqueda mediante zona o coordenadas. 
+***
+## Identificación y descripción de los interesados
+![1](https://user-images.githubusercontent.com/108761435/200914343-10eab0a5-edb4-4ae0-8e1a-df3b93487b73.PNG)
+***
+![2](https://user-images.githubusercontent.com/108761435/200914460-99b78621-0375-44d9-afb8-b95b88c480a3.PNG)
+***
+![3](https://user-images.githubusercontent.com/108761435/200914522-601a470d-d327-43a4-adbc-2a2fb7cbc03b.PNG)
+***
+![4](https://user-images.githubusercontent.com/108761435/200914590-2075f7c9-23a0-4caa-bd69-e3e26efb6719.PNG)
 
-Nosotros como creadores de la plataforma planeamos generar ingresos mediante anuncios, claro de una manera moderada y que no sea incómodo para el uso de esta misma, y también por medio de las suscripciones de nuestros usuarios, la tarifa sería más alta para los usuarios que son propietarios y un precio estándar para los que no lo son.
+***
+## Tablero de visión del producto 
+![vision de producto](https://user-images.githubusercontent.com/108761435/200917847-9e09c799-b6d2-4301-bf33-f4ac3f39aad6.PNG)
+***
+## Validación de usuarios
+![validacion de usuarios](https://user-images.githubusercontent.com/108761435/200925620-e79693d8-00cd-4684-9c49-09744c8e026b.PNG)
+***
+
+
+
+
+
+
+
+
+
+
