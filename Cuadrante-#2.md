@@ -19,6 +19,7 @@
 ![Flujo de tareas por funcionalidades](https://user-images.githubusercontent.com/108761435/200942834-bd331ebc-9f4c-477e-813e-8febfbdd5533.PNG)
 ***
 ## Cuadro de objetos aplicando metodología OOUX
+![OOUX](https://user-images.githubusercontent.com/108761435/200948450-19fe6e1d-625d-40f6-9676-33612c4fc70f.PNG)
 
 
 
